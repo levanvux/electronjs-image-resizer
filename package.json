@@ -1,0 +1,46 @@
+{
+  "name": "electronjs-image-resizer",
+  "productName": "Image Resizer",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "startDev": "electronmon .",
+    "build": "electron-builder"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/levanvux/electronjs-image-resizer.git"
+  },
+  "author": "levanvux",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/levanvux/electronjs-image-resizer/issues"
+  },
+  "homepage": "https://github.com/levanvux/electronjs-image-resizer#readme",
+  "description": "",
+  "dependencies": {
+    "electronmon": "^2.0.3",
+    "resize-img": "^2.0.0",
+    "toastify-js": "^1.12.0"
+  },
+  "devDependencies": {
+    "electron": "^20.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.levanvux.imgresizer",
+    "productName": "Image Resizer",
+    "icon": "assets/win/icon.ico",
+    "win": {
+      "target": "portable"
+    },
+    "mac": {
+      "icon": "assets/mac/icon.icns"
+    },
+    "linux": {
+      "icon": "assets/linux/icon.png"
+    }
+  },
+  "_note": "in build, nsis = installer, portable = single executable \n when build, run cmd/powershell as administrator"
+}
